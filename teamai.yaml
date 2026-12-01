@@ -11,5 +11,3 @@ sharing:
     injectShellProfile: true
   gitExclude:
     enabled: true
-reviewers:
-  - Allen
